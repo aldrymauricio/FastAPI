@@ -1,0 +1,22 @@
+# Entornos virtuales
+venv/
+vnv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Material de clase y reportes (no es código)
+guias/
+*.docx
+*.pptx
+*.pdf
